@@ -1,0 +1,89 @@
+{
+  "batch": "001-010",
+  "source": {
+    "name": "Serebii.net Pokémon artwork",
+    "baseUrl": "https://www.serebii.net/pokemon/art/"
+  },
+  "pokemon": [
+    {
+      "id": 1,
+      "name": "Bulbasaur",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/001.png",
+      "localPath": "/assets/pokemon-art/0001.png",
+      "scale": 2.25,
+      "yOffset": 0.2
+    },
+    {
+      "id": 2,
+      "name": "Ivysaur",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/002.png",
+      "localPath": "/assets/pokemon-art/0002.png",
+      "scale": 2.2,
+      "yOffset": 0.12
+    },
+    {
+      "id": 3,
+      "name": "Venusaur",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/003.png",
+      "localPath": "/assets/pokemon-art/0003.png",
+      "scale": 2.45,
+      "yOffset": 0.05
+    },
+    {
+      "id": 4,
+      "name": "Charmander",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/004.png",
+      "localPath": "/assets/pokemon-art/0004.png",
+      "scale": 2.15,
+      "yOffset": 0.16
+    },
+    {
+      "id": 5,
+      "name": "Charmeleon",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/005.png",
+      "localPath": "/assets/pokemon-art/0005.png",
+      "scale": 2.2,
+      "yOffset": 0.14
+    },
+    {
+      "id": 6,
+      "name": "Charizard",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/006.png",
+      "localPath": "/assets/pokemon-art/0006.png",
+      "scale": 2.65,
+      "yOffset": 0.03
+    },
+    {
+      "id": 7,
+      "name": "Squirtle",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/007.png",
+      "localPath": "/assets/pokemon-art/0007.png",
+      "scale": 2.05,
+      "yOffset": 0.18
+    },
+    {
+      "id": 8,
+      "name": "Wartortle",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/008.png",
+      "localPath": "/assets/pokemon-art/0008.png",
+      "scale": 2.18,
+      "yOffset": 0.14
+    },
+    {
+      "id": 9,
+      "name": "Blastoise",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/009.png",
+      "localPath": "/assets/pokemon-art/0009.png",
+      "scale": 2.38,
+      "yOffset": 0.08
+    },
+    {
+      "id": 10,
+      "name": "Caterpie",
+      "sourceUrl": "https://www.serebii.net/pokemon/art/010.png",
+      "localPath": "/assets/pokemon-art/0010.png",
+      "scale": 1.95,
+      "yOffset": 0.22
+    }
+  ]
+}

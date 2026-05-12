@@ -1,0 +1,14 @@
+{
+  "name": "serebii-3d-pokedex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:publish": "node scripts/check-publish.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
+    "sync:art": "node scripts/sync-pokemon-art.mjs",
+    "sync:pokedex": "node scripts/sync-serebii.mjs"
+  }
+}
